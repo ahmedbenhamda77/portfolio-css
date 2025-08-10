@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body style="background-color: bisque;">
+
+ 
+  <header>
+    <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#work">Work</a>
+    <a href="#resume">Resume</a>
+    <a href="#contact">Contact</a>
+  
+
+    </nav>
+  </header>
+
+  
+  <section id="home" class="a">
+    <h1>Welcome to My Portfolio</h1><fieldset>
+    <p>Hello! I'm a web developer passionate about building functional and beautiful websites.</p></fieldset>
+  </section>
+
+  <section id="about" class="b">
+    <h2>About Me</h2><fieldset>
+    <p>I’m a student keen on learning HTML, CSS, and JavaScript. I enjoy solving problems and creating interactive web applications.</p></fieldset>
+    
+    <video width="320" height="240" controls>
+      <source src="intro.mp4" type="video/mp4">
+    </video>
+  </section>
+
+
+  <section id="work" class="c">
+    <h2>My Work</h2><fieldset>
+    <ul>
+      <li>Personal Website </li>
+      <li>portfolio</li>
+      <li> restaurant menu</li>
+      <li>graphic designs</li>
+    </ul></fieldset>
+  </section>
+
+  <section id="resume" class="d">
+    <h2>Resume</h2>
+    <table border="1">
+      <th>
+        <tr>
+          <th>Year</th>
+          <th>Experience</th>
+        </tr>
+      </th>
+      
+        <tr>
+          <td>2025</td>
+          <td>first year college student</td>
+        </tr>
+        <tr>
+          <td>2025</td>
+          <td>web development course and grapphic design</td>
+        </tr>
+      
+    </table>
+  </section>
+
+  <section id="contact"  class="e">
+    <h2>Contact Me</h2>
+    <form action="submit_form.html" method="POST">
+      <label for="name">Name:</label><br />
+      <input type="text" id="name" name="name" required><br />
+
+      <label for="email">Email:</label><br />
+      <input type="email" id="email" name="email" required><br />
+
+      <label for="message">Message:</label><br />
+      <textarea id="message" name="message" rows="5" required></textarea><br />
+
+      <input type="submit" value="Send Message">
+    </form>
+  </section>
+
+  <footer>
+    <p> 2025 My Portfolio          |         All rights reserved.</p>
+  </footer>
+
+</body>
+</html>

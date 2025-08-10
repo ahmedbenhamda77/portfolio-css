@@ -1,0 +1,80 @@
+.roboto-text {
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400; /* Example: normal weight */
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+nav {
+  display: flex;
+  gap: 10px; /* Space between items */
+}
+
+nav a {
+  background-color: white;
+  padding: 8px 15px;
+  border-radius: 5px;
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+}
+header {
+  display: flex;
+  justify-content: flex-end; /* Push content to the right */
+  padding: 10px;
+  background-color: brown;
+}
+.a p{
+    font-weight: bolder;
+
+}
+.b p{
+    font-weight: bolder;
+
+}
+.b video{
+    display: block;
+  margin: 20px auto;
+   
+
+}
+.c{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.c ul{
+    font-size: larger;
+}
+.d{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.d table{
+    font-size: 20px;       
+  border-collapse: collapse;
+  width: 80%;            
+  margin: 0 auto; 
+}
+.e{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+footer p{
+    background-color: rgb(175, 83, 34);
+  padding: 8px 10px;
+  border-radius: 5px;
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+}
+body{
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings: "wdth" 100;
+  background-color: bisque; }
